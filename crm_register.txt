@@ -1,0 +1,1 @@
+request_id_crm,company,priority,id_client,id_type_client,incidence_type,requirement,context
