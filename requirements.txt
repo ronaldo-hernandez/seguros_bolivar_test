@@ -1,0 +1,5 @@
+uvicorn
+fastapi
+google-generativeai
+python-dotenv
+Jinja2
